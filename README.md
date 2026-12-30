@@ -124,4 +124,4 @@ This system is designed to align with:
 - **Enhanced Observability**: Implement field-level tracing to automate incident responses in production.  
 - **AI Evolution**: Introduce an explainability mechanism for AI-generated recommendations.  
 
-For questions or contributions, contact **Alicia Goh (EF361)** via [GitHub Issues](https://github.com/EF361/elderly-management-system/issues).
+For questions or contributions, contact **Jiro (EF361)** via [GitHub Issues](https://github.com/EF361/elderly-management-system/issues).
